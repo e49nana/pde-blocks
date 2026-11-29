@@ -21,14 +21,28 @@ This project builds a small PyTorch library in which one chooses a PDE and a sch
 
 Reading notes live in [`literature/`](literature/).
 
-## Status
+## Installation
 
-| Phase | Dates | Status |
+Requires Python ≥ 3.10.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+pytest
+```
+
+## Milestones
+
+| Milestone | Date | Status |
 |---|---|---|
-| 1 — Foundations: diffusion schemes, von Neumann stability, ResNets | 14.10 – 08.11 | 🔄 in progress |
-| 2 — Library: `DiffusionBlock`, `SymResBlock`, activations, stability tool | 09.11 – 20.12 | planned |
-| 3 — Experiments and theory | 04.01 – 22.01 | planned |
-| 4 — Report and talk | by 12.02.2027 | planned |
+| J1 — Explicit scheme for 1D heat equation and von Neumann stability | 26.11.2026 | 🔄 in progress |
+| J2 — Reproducible ResNet baseline on MNIST, papers read | 10.12.2026 | planned |
+| J3 — First PDE block tested (`v0.1`) | 17.12.2026 | planned |
+| J4 — Symmetric block and stability tool | 23.12.2026 | planned |
+| J5 — Core library complete (`v0.2`) and benchmark results | 14.01.2027 | planned |
+| J6 — Code freeze (`v1.0`), full report draft | 21.01.2027 | planned |
+| J7 — Report submitted, talk given | by 11.02.2027 | planned |
 
 Scope and schedule are to be confirmed with the supervisor.
 

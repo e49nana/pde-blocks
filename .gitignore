@@ -1,7 +1,19 @@
+# Python
 __pycache__/
 *.egg-info/
+build/
+dist/
 .pytest_cache/
 .venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Datasets and training runs (regenerated, never committed)
 data/
 runs/
+
+# Editors and OS
+.vscode/
+.idea/
 .DS_Store
